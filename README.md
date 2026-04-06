@@ -1,10 +1,20 @@
-# Jasmine and visually tested modules
+# expogo2026
+## following the instructions in March 2026
 
-This template provides a starting point for solving simple problems and testing the solutions with jasmine and visually.
+TLDR;
+
+Install Expo Go on your device.
+
+In the codespace created from this template run
 
 ```bash
 npm install
-npm run dev
+npx expo start --tunnel
 ```
 
-See `spec/hello_spec.js`, `src/hello.js` and `src/components/Hello.jsx`.
+Scan the qrcode from the terminal window, and you should be able to see your app.
+
+Use the import in index.js to integrate your /src folder.
+Remove the App.js
+
+You should be able to see your loyalty/ordering app on your phone
